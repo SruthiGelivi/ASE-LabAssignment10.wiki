@@ -1,0 +1,7 @@
+ASE-LabAssignment10:
+
+
+In this assignment I have created a signup page and used mongodb to store the details of the users. The details of the users is displayed on the homepage and update, delete buttons are provided to update the information for a team and delete the information for a team. The application is deployed to AWS.
+
+
+Home page:
