@@ -5,3 +5,6 @@ In this assignment I have created a signup page and used mongodb to store the de
 
 
 Home page:
+
+
+![](https://github.com/SruthiGelivi/ASE-LabAssignment10/blob/master/Documentation/home-details.png)
