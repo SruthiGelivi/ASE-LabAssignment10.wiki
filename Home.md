@@ -5,6 +5,12 @@ In this assignment I have created a signup page and used mongodb to store the de
 
 
 Home page:
-
+Displays User details:
 
 ![](https://github.com/SruthiGelivi/ASE-LabAssignment10/blob/master/Documentation/home-details.png)
+
+
+Database:
+
+
+![](https://github.com/SruthiGelivi/ASE-LabAssignment10/blob/master/Documentation/db.png)
