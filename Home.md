@@ -28,3 +28,22 @@ The entered values are updated to database:
 User details after the update:
 
 ![](https://github.com/SruthiGelivi/ASE-LabAssignment10/blob/master/Documentation/update-web.png)
+
+
+Delete record:
+
+The record to be deleted ID is entered and on clicking the delete button the record is deleted.
+![](https://github.com/SruthiGelivi/ASE-LabAssignment10/blob/master/Documentation/delt-home.png)
+
+User details after deleting the record:
+![](https://github.com/SruthiGelivi/ASE-LabAssignment10/blob/master/Documentation/delt-web.png)
+
+Deployment:
+
+The application is deployed on AWS
+
+![](https://github.com/SruthiGelivi/ASE-LabAssignment10/blob/master/Documentation/deployment.png)
+
+URL:
+
+http://sample-env.wa6zdhjejc.us-east-1.elasticbeanstalk.com/
